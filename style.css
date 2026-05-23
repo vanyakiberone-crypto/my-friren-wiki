@@ -1,0 +1,130 @@
+
+body {
+ background-color: rgb(136, 165, 159);
+ font-size: 15px;
+  font-family: 'Comic Sans MS';
+  background-image: url(img/fon.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+
+
+}
+.btn {
+    color: gold;
+    text-decoration: none;
+    background-color: cornflowerblue;
+    padding: 20px;
+    border-radius: 50%;
+}
+
+.main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    background-color: #222;
+    color: white;
+    padding: 15px;
+}
+
+html, body{
+    height: 100%;
+    margin: 0;
+}
+
+.container {
+    background-color: rgba(255, 255, 255, 0.85);
+    border-radius: 20px;
+    margin: 40px auto;
+    max-width: 90%;
+    padding: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+iframe {
+    display: block;
+    margin: 30px auto;
+    border-radius: 20px;
+}
+
+h1 {
+   text-align: center; 
+   font-size: 48px;
+   color: lab(91.12% -48.08 -14.14);
+   margin-bottom: 20px;
+}
+
+p {
+    line-height: 1.7;
+    text-align: justify;
+    color: #030303;
+    font-size: 12px;
+}
+
+.button {
+    margin: 5px 10px;
+    padding: 8px 10px;
+    background-color: #2aa3a3;
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    border-radius: 10px;
+    display: inline-block;
+}
+
+.button:hover{
+    background-color: #104646;
+}
+
+table {
+    margin: 20px auto;
+    background-color: white;
+    border-radius: 10px;
+    border-color: #222;
+    border-collapse: collapse;
+}
+
+td {
+    padding: 10px 15px;
+    border-bottom: 1px solid #8c8c8c
+}
+
+.maim_img:hover {
+    width: 250px;
+}
+
+.maim_img {
+    transition: width 0.3s ease-out 0s;
+}
+
+.btn:hover {
+    padding: 100px;
+    font-size: 20px;
+    color:darkblue;
+    background-color: rgb(48, 120, 67);
+}
+
+.btn {
+    transition: all 0.3s ease-in 0s;
+}
+
+
